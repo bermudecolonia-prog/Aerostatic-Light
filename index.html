@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff7fa">
+  <meta name="description" content="Ramos de globos, regalos y sorpresas únicas en Chimbote, Nuevo Chimbote y Coishco.">
+  <title>Aerostatic Light | Ramos de Globos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement">✨ Creamos momentos inolvidables · Chimbote, Nuevo Chimbote y Coishco</div>
+  <header class="header">
+    <a class="brand" href="#inicio" aria-label="Aerostatic Light inicio">
+      <span class="brand-mark">A<span>✦</span></span>
+      <span><strong>Aerostatic Light</strong><small>RAMOS DE GLOBOS</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">☰</button>
+    <nav id="nav">
+      <a href="#inicio">Inicio</a><a href="#catalogo">Catálogo</a><a href="#personalizados">Personalizados</a><a href="#entregas">Entregas</a>
+    </nav>
+    <button class="cart-button" id="openCart">Bolsa <span id="cartCount">0</span></button>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <span class="eyebrow">REGALOS QUE HABLAN POR TI</span>
+        <h1>Haz que su día<br><em>brille diferente.</em></h1>
+        <p>Ramos de globos y sorpresas únicas, preparados con cariño para celebrar esos momentos que merecen ser inolvidables.</p>
+        <div class="hero-actions"><a class="btn primary" href="#catalogo">Explorar catálogo <span>↗</span></a><a class="text-link" href="#personalizados">Crear mi sorpresa</a></div>
+        <div class="hero-note"><span>♡</span> Detalles hechos para emocionar</div>
+      </div>
+      <div class="hero-art">
+        <div class="hero-orbit"></div>
+        <div class="hero-photo">
+          <div class="balloon b1"></div><div class="balloon b2"></div><div class="balloon b3"></div>
+          <div class="gift-box"><div class="ribbon"></div><div class="bow">∞</div></div>
+          <div class="photo-caption">Un detalle, mil emociones.</div>
+        </div>
+        <div class="floating-tag">Hecho con ♡</div>
+        <span class="spark s1">✧</span><span class="spark s2">✦</span>
+      </div>
+    </section>
+
+    <section class="trust-strip">
+      <div><span>♡</span><strong>Diseños especiales</strong><small>Cada detalle importa</small></div>
+      <div><span>✧</span><strong>Personaliza tu regalo</strong><small>Colores y dedicatorias</small></div>
+      <div><span>⌖</span><strong>Entrega coordinada</strong><small>Consulta tu zona</small></div>
+    </section>
+
+    <section class="section" id="catalogo">
+      <div class="section-heading">
+        <div><span class="eyebrow">NUESTRA SELECCIÓN</span><h2>Detalles para <em>celebrar</em></h2></div>
+        <p>Encuentra ese regalo especial. Puedes añadir tus favoritos a la bolsa y enviarnos tu pedido por WhatsApp.</p>
+      </div>
+      <div class="filters" id="filters">
+        <button class="filter active" data-filter="Todos">Todos</button>
+        <button class="filter" data-filter="Ramos">Ramos de globos</button>
+        <button class="filter" data-filter="Regalos">Regalos</button>
+        <button class="filter" data-filter="Sorpresas">Sorpresas</button>
+      </div>
+      <div class="products" id="products"></div>
+      <p class="sample-note">Precios referenciales de ejemplo. Se pueden actualizar cuando tengas tu lista definitiva.</p>
+    </section>
+
+    <section class="custom-section" id="personalizados">
+      <div class="custom-art"><div class="custom-balloon one"></div><div class="custom-balloon two"></div><div class="custom-ribbon">♡</div></div>
+      <div class="custom-copy"><span class="eyebrow">HECHO A TU MANERA</span><h2>Tu idea merece<br><em>un toque especial.</em></h2><p>Cuéntanos qué quieres celebrar, los colores que imaginas y el mensaje que deseas dedicar. Juntos crearemos una sorpresa única.</p><a class="btn light" href="#pedido">Personalizar mi pedido ↗</a></div>
+    </section>
+
+    <section class="section delivery" id="entregas">
+      <div class="section-heading"><div><span class="eyebrow">LLEGAMOS A TU CELEBRACIÓN</span><h2>Coordinamos tu <em>entrega</em></h2></div><p>Atendemos pedidos en Chimbote, Nuevo Chimbote y Coishco.</p></div>
+      <div class="delivery-grid">
+        <article><span class="delivery-icon">⌖</span><h3>Chimbote</h3><p>Consulta disponibilidad y costo de envío por WhatsApp.</p></article>
+        <article><span class="delivery-icon">✧</span><h3>Nuevo Chimbote</h3><p>Coordinamos la entrega según tu dirección.</p></article>
+        <article><span class="delivery-icon">♡</span><h3>Coishco</h3><p>Escríbenos para confirmar cobertura y tarifa.</p></article>
+      </div>
+      <div class="policy"><div><strong>Reserva con anticipación</strong><p>Realiza tu pedido con al menos 24 horas de anticipación.</p></div><div><strong>Adelanto del 50%</strong><p>Se confirma con adelanto por Yape o transferencia. El saldo puede pagarse en efectivo al recibir.</p></div></div>
+    </section>
+
+    <section class="order-cta" id="pedido"><span class="eyebrow">¿LISTO PARA SORPRENDER?</span><h2>Hagamos algo <em>inolvidable.</em></h2><p>Estamos listos para ayudarte a elegir el detalle perfecto.</p><button class="btn primary" id="contactButton">Hablar por WhatsApp ↗</button></section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#inicio"><span class="brand-mark">A<span>✦</span></span><span><strong>Aerostatic Light</strong><small>RAMOS DE GLOBOS</small></span></a><p>Ramos de globos y sorpresas únicas.<br>Chimbote · Nuevo Chimbote · Coishco</p><small>© <span id="year"></span> Aerostatic Light. Hecho con cariño.</small></footer>
+
+  <div class="cart-backdrop" id="cartBackdrop"></div>
+  <aside class="cart-panel" id="cartPanel" aria-label="Tu bolsa">
+    <div class="cart-head"><div><span class="eyebrow">TU SELECCIÓN</span><h2>Mi bolsa</h2></div><button id="closeCart" class="close">×</button></div>
+    <div id="cartItems" class="cart-items"><p class="empty">Todavía no agregaste productos.</p></div>
+    <div class="cart-bottom"><div class="total"><span>Total referencial</span><strong id="cartTotal">S/ 0.00</strong></div><button class="btn primary full" id="checkout">Pedir por WhatsApp ↗</button><small>El envío se cotiza según la ubicación. Pedido con 24 h de anticipación y adelanto del 50%.</small></div>
+  </aside>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
